@@ -1,0 +1,1 @@
+if git hub dont take images and videos that we are storying in the server how will it work actually When we deploy that app,
